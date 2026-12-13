@@ -1,0 +1,30 @@
+name: leafdoc
+description: "LeafDoc - Crop Disease Detector"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image: ^4.13.1
+  image_picker: ^1.1.2
+  material_ui: ^1.13.0
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  sqflite: ^2.4.7
+  tflite_core: ^0.12.14
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/ml/plant_disease.tflite
+    - assets/ml/labels.txt
